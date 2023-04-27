@@ -10,7 +10,8 @@ Validar email do usuário -> função logica e testes
 
 Épicos:
  Criação de usuário
-  Histórias: 
+
+ - Histórias: 
   - Criação de tela de de login
       - Definir o design dessa tela
       - Fazer a task usando o react
@@ -20,8 +21,6 @@ Validar email do usuário -> função logica e testes
       - Integração front-end
   - CI
     - Fazer o setup do CI/Sei la
-
-
 - Criação de produtos
 - Visualização de produtos
 

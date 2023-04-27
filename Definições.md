@@ -12,15 +12,15 @@ Validar email do usuário -> função logica e testes
  Criação de usuário
 
  - Histórias: 
-  - Criação de tela de de login
-      - Definir o design dessa tela
-      - Fazer a task usando o react
-  - Criação do banco de dados do usário
-      - Setup 
-      - Comunicação com firebase (salvar usuário)
-      - Integração front-end
-  - CI
-    - Fazer o setup do CI/Sei la
+      - Criação de tela de de login
+          - Definir o design dessa tela
+          - Fazer a task usando o react
+      - Criação do banco de dados do usário
+           - Setup 
+           - Comunicação com firebase (salvar usuário)
+           - Integração front-end
+      - CI
+           - Fazer o setup do CI/Sei la
 - Criação de produtos
 - Visualização de produtos
 

@@ -1,3 +1,2 @@
-- Ei, com 1<i<n. Essa label significa que a issue faz parte do épico 1, se uma issue tiver apenas essa label significa que ela é o próprio épico. 
-- Hi, com 1<i<n. Essa label significa que a issue faz parte da história 1, se uma issue tiver apenas Ei e Hi, significa que ela é a própria história.
-- Ti, com 1<i<n. Essa label sempre vem acompanhada de Ei, e Hi. Significando que ela é uma task da história Hi e épico Ei.
+- Ei, com 1<i<n. Se a isso tem apenas essa label, significa que ela é uma issue do próprio épico
+- Hi, com 1<i<n. Se essa issue tiver essa label e a label Ei, significa que é uma história Hi do épico Ei. Se essa issue tiver apenas Hi como label, significa que é uma task da Hi.
